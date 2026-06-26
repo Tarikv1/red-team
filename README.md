@@ -39,4 +39,4 @@ It also triggers on its own before Claude is about to approve a non-trivial idea
 
 ## Credit
 
-Inspired by a Nate Herk YouTube video.
+Inspired by [this Nate Herk YouTube video](https://www.youtube.com/watch?v=iTY8Q449YNQ).
